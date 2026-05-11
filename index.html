@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smoky Effect - Rosa</title>
+    <style>
+        /* Configuração do fundo e centralização */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #1a1a1a; /* Fundo escuro para destacar o rosa */
+            overflow: hidden;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Container do texto */
+        .smoky-text {
+            display: flex;
+            cursor: default;
+        }
+
+        /* Estilização de cada letra */
+        .smoky-text span {
+            display: inline-block;
+            font-size: 8rem;
+            font-weight: bold;
+            color: #ff69b4; /* Rosa Choque */
+            transition: 0.8s ease-out;
+            text-transform: uppercase;
+            letter-spacing: 10px;
+        }
+
+        /* Efeito ao passar o mouse (Hover) */
+        .smoky-text:hover span {
+            filter: blur(20px);
+            opacity: 0;
+            transform: translateY(-50px) rotate(15deg) scale(1.5);
+        }
+
+        /* Atraso (delay) para cada letra criar o movimento de fumaça fluida */
+        .smoky-text span:nth-child(1) { transition-delay: 0s; }
+        .smoky-text span:nth-child(2) { transition-delay: 0.1s; }
+        .smoky-text span:nth-child(3) { transition-delay: 0.2s; }
+        .smoky-text span:nth-child(4) { transition-delay: 0.3s; }
+        .smoky-text span:nth-child(5) { transition-delay: 0.4s; }
+
+    </style>
+</head>
+<body>
+
+    <div class="smoky-text">
+        <span>S</span>
+        <span>M</span>
+        <span>O</span>
+        <span>K</span>
+        <span>Y</span>
+    </div>
+
+</body>
+</html>
